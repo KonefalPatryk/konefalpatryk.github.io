@@ -3,263 +3,354 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Patryk Konefal — Technical Artist</title>
-  <meta name="description" content="Patryk Konefal: technical artist and First Class Computer Games Development graduate who turns ideas into working real-time prototypes in Unreal Engine 5, Unity and C++.">
-  <meta name="theme-color" content="#0b101c">
-  <meta property="og:title" content="Patryk Konefal — Technical Artist">
-  <meta property="og:description" content="Technical artist turning ideas into working real-time prototypes in Unreal Engine 5, Unity and C++.">
+  <title>Patryk Konefal - Technical Artist</title>
+  <meta name="description" content="Portfolio of Patryk Konefal, technical artist and Computer Games Development graduate. Unreal Engine 5, Unity, C++ and Blender.">
+  <meta property="og:title" content="Patryk Konefal - Technical Artist">
   <meta property="og:image" content="assets/img/artefact-artefact.webp">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2l14 14-14 14L2 16z' fill='%232f9bff'/%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip" href="#games">Skip to games</a>
 
-  <!-- ===== Top nav ===== -->
-  <header class="nav" id="nav">
-    <div class="nav-in">
-      <a class="nav-logo" href="#home" aria-label="Patryk Konefal, Technical Artist, home">
-                <span class="nav-brand"><span class="nav-name">Patryk Konefal</span><span class="nav-sub">Technical Artist</span></span>
-      </a>
-      <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span><span></span></button>
-      <nav id="menu" class="menu" aria-label="Main">
-        <div class="dd">
-          <a href="#games">Games</a>
-          <div class="dd-panel" id="dd-panel"><p class="dd-head">All games</p><ul id="dd-list"></ul></div>
-        </div>
-        <a href="#videos">Videos</a>
-        <a href="#profile">Profile</a>
-        <a href="#contact">Contact</a>
-        <a href="https://www.linkedin.com/in/konefalpatryk/" target="_blank" rel="noopener" class="hexbtn hexbtn-pink menu-cta"><span>LinkedIn</span></a>
-      </nav>
+<header class="top">
+  <div class="wrap">
+    <p class="name"><a href="#">Patryk Konefal</a></p>
+    <p class="role">Technical Artist, Northampton UK</p>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#kbm">KBM</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="https://www.linkedin.com/in/konefalpatryk/">LinkedIn</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="intro">
+    <p>I'm a technical artist with a First Class degree in Computer Games Development. I mostly work in Unreal Engine 5, Unity, C++ and Blender, building tools, prototypes and rigs.</p>
+    <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/rG_R6Gust3s" title="Showreel" allowfullscreen></iframe></div>
+    <p class="caption">Showreel</p>
+  </section>
+
+  <section id="work">
+    <h2>Work</h2>
+    <ul class="index">
+      <li><a href="#nanite-pcg"><img src="assets/thumb/artefact-artefact.webp" alt="" loading="lazy">Nanite PCG Artefact</a></li>
+      <li><a href="#poplearner"><img src="assets/thumb/poplearner-poplearner.webp" alt="" loading="lazy">PopLearner</a></li>
+      <li><a href="#lol-saber-mod"><img src="assets/thumb/lol-saber-cover.webp" alt="" loading="lazy">Saber x Riven Mod</a></li>
+      <li><a href="#lol-items-mod"><img src="assets/thumb/lolitems-cover.webp" alt="" loading="lazy">League Items Mod</a></li>
+      <li><a href="#cleanslate"><img src="assets/thumb/cleanslate-cleanslate.webp" alt="" loading="lazy">Cleanslate</a></li>
+      <li><a href="#l-system-trees"><img src="assets/thumb/lsystem-lsystem.webp" alt="" loading="lazy">L-System Tree Generator</a></li>
+      <li><a href="#battleforge-modding"><img src="assets/thumb/battleforge-1.webp" alt="" loading="lazy">BattleForge Modding</a></li>
+      <li><a href="#3d-scanning"><img src="assets/thumb/scan-cover.webp" alt="" loading="lazy">3D Scanning</a></li>
+      <li><a href="#amaurosis"><img src="assets/thumb/amaurosis-amaurosis.webp" alt="" loading="lazy">Amaurosis</a></li>
+      <li><a href="#vr-crane"><img src="assets/thumb/vr-vr.webp" alt="" loading="lazy">VR Sci-Fi Crane</a></li>
+      <li><a href="#vivifica"><img src="assets/thumb/third-person-vivifica.webp" alt="" loading="lazy">Sci-Fi Third Person</a></li>
+      <li><a href="#scavenger"><img src="assets/thumb/tank-tank.webp" alt="" loading="lazy">Scavenger</a></li>
+      <li><a href="#cpp-foundations"><img src="assets/thumb/cpp-cover.webp" alt="" loading="lazy">C++ Foundations</a></li>
+      <li><a href="#kbm"><img src="assets/thumb/kbm-cover.webp" alt="" loading="lazy">KBM Static Skates</a></li>
+    </ul>
+
+    <article id="nanite-pcg">
+      <h3>Nanite PCG Artefact</h3>
+      <p class="meta">Dissertation, Unreal Engine 5.2, C++ and Blueprint</p>
+      <p>My dissertation was on photorealistic environments with procedural content generation. I looked at how PCG affects speed and scale in game development, then built a set of C++ and Blueprint tools on top of Unreal's PCG framework so environment artists can block out forests and other foliage-heavy areas quickly.</p>
+      <ul>
+        <li>Foliage generation tool built on the UE5.2 PCG plugin and PCG Graph</li>
+        <li>Spline-based placement for shaping areas</li>
+        <li>Nanite foliage for high detail at a reasonable cost</li>
+        <li>Automates the repetitive parts of set dressing</li>
+      </ul>
+      <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/sjx6G3aaul8" title="Nanite PCG Artefact video" loading="lazy" allowfullscreen></iframe></div>
+      <div class="gallery">
+        <a href="assets/img/artefact-artefact.webp"><img src="assets/thumb/artefact-artefact.webp" alt="PCG forest" loading="lazy"></a>
+        <a href="assets/img/artefact-pcgnonanite.webp"><img src="assets/thumb/artefact-pcgnonanite.webp" alt="PCG without Nanite" loading="lazy"></a>
+        <a href="assets/img/artefact-pcgnanite.webp"><img src="assets/thumb/artefact-pcgnanite.webp" alt="PCG with Nanite" loading="lazy"></a>
+      </div>
+    </article>
+
+    <article id="poplearner">
+      <h3>PopLearner</h3>
+      <p class="meta">Educational Android game, Unreal Engine 5.6, C++ and Blueprint</p>
+      <p>A learning game for young kids where you pop bubbles to practise numbers and letters. Levels and menus are generated with PCG, so adding content is easy, and new levels unlock as the player progresses.</p>
+      <ul>
+        <li>Built the whole prototype myself in C++ and Blueprint</li>
+        <li>PCG Graph spawns the bubbles and assigns a number or letter to each level</li>
+        <li>Level select menu builds itself from the player's progress</li>
+        <li>Child lock, inventory and save system</li>
+        <li>Set up the Android SDK, NDK and JDK and went through Google Play's publishing requirements</li>
+        <li>Implemented microtransactions, which were part of the brief for the mobile game prototyping module</li>
+      </ul>
+      <p class="small">Microtransactions wouldn't be in a finished version. It's an educational game for kids, and they were only added to meet the module criteria.</p>
+      <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/YuaU9PwrPJM" title="PopLearner video" loading="lazy" allowfullscreen></iframe></div>
+      <div class="gallery">
+        <a href="assets/img/poplearner-poplearnermenu.webp"><img src="assets/thumb/poplearner-poplearnermenu.webp" alt="PopLearner menu" loading="lazy"></a>
+        <video src="assets/img/poplearner-poplearnerexample.mp4" controls muted playsinline preload="metadata"></video>
+        <video src="assets/img/poplearner-poplearnerexample2.mp4" controls muted playsinline preload="metadata"></video>
+      </div>
+    </article>
+
+    <article id="lol-saber-mod">
+      <h3>Saber x Riven Mod</h3>
+      <p class="meta">League of Legends mod, 2026, Blender</p>
+      <p>I took the Saber model and textures from an existing mod and re-rigged them onto Riven's Broken Covenant skin. Everything else from Broken Covenant stays the same, including the VFX and animations. Players who use that skin have built their muscle memory around its keyframe timings, so the brief was to re-rig without touching the animations. Most of the work was redoing the weight painting for the whole character so the armour, skirt and sword deform properly in every animation.</p>
+      <ul>
+        <li>Moved the Saber mesh onto Riven's skeleton and checked every animation in Blender against the original skin</li>
+        <li>Riven's sword is split into separate floating pieces that come apart during animations. I split Saber's sword the same way and weighted each piece to its own weapon bone</li>
+        <li>Tested in game with Flint and LTK Manager</li>
+      </ul>
+      <p>If I did it again, I would adjust some keyframes to improve the skirt animations.</p>
+      <div class="gallery">
+        <video src="assets/img/lol-saber-ingame.mp4" controls muted playsinline preload="metadata"></video>
+        <video src="assets/img/lol-saber-blender.mp4" controls muted playsinline preload="metadata"></video>
+        <a href="assets/img/lol-saber-1.webp"><img src="assets/thumb/lol-saber-1.webp" alt="Saber mod in game" loading="lazy"></a>
+        <a href="assets/img/lol-saber-2.webp"><img src="assets/thumb/lol-saber-2.webp" alt="Saber mod in game" loading="lazy"></a>
+        <a href="assets/img/lol-saber-split-note.webp"><img src="assets/thumb/lol-saber-split-note.webp" alt="Sword split into pieces" loading="lazy"></a>
+        <a href="assets/img/lol-saber-weights.webp"><img src="assets/thumb/lol-saber-weights.webp" alt="Weight painting" loading="lazy"></a>
+        <a href="assets/img/lol-saber-side.webp"><img src="assets/thumb/lol-saber-side.webp" alt="Side view" loading="lazy"></a>
+        <a href="assets/img/lol-saber-wire.webp"><img src="assets/thumb/lol-saber-wire.webp" alt="Wireframe" loading="lazy"></a>
+      </div>
+      <p class="small">Original Saber mod by <a href="https://runeforge.dev/mods/saber-riven-2">Felix172</a>.</p>
+    </article>
+
+    <article id="lol-items-mod">
+      <h3>League Items Mod</h3>
+      <p class="meta">League of Legends mod, Blender</p>
+      <p>An add-on to a Binding of Isaac themed Kog'Maw mod. I modelled Rabadon's Deathcap and Luden's Echo from scratch using the item art as reference, then set the mod up so each model appears on the character in game once you buy that item.</p>
+      <ul>
+        <li>Sculpted and textured both items in Blender to match the reference images</li>
+        <li>Attached both items to the character's skeleton so they follow the animations</li>
+        <li>Set up the mod files so a model only shows after a specific item has been bought. As far as I know nobody had worked out how to do this before, and it's the part I'm proudest of</li>
+        <li>Tested it in game by buying each item and checking the model appears</li>
+      </ul>
+      <div class="gallery">
+        <video src="assets/img/lolitems-ingame.mp4" controls muted playsinline preload="metadata"></video>
+        <video src="assets/img/lolitems-wip.mp4" controls muted loop playsinline preload="metadata"></video>
+        <a href="assets/img/lolitems-sculpt.webp"><img src="assets/thumb/lolitems-sculpt.webp" alt="Deathcap sculpt" loading="lazy"></a>
+        <a href="assets/img/lolitems-flat.webp"><img src="assets/thumb/lolitems-flat.webp" alt="Deathcap texture work" loading="lazy"></a>
+        <a href="assets/img/lolitems-render.webp"><img src="assets/thumb/lolitems-render.webp" alt="Deathcap render" loading="lazy"></a>
+        <a href="assets/img/lolitems-lighting.webp"><img src="assets/thumb/lolitems-lighting.webp" alt="Deathcap lighting test" loading="lazy"></a>
+        <a href="assets/img/lolitems-final.webp"><img src="assets/thumb/lolitems-final.webp" alt="Finished Rabadon's Deathcap next to the reference" loading="lazy"></a>
+        <a href="assets/img/lolitems-ludens.webp"><img class="fit" src="assets/thumb/lolitems-ludens.webp" alt="Luden's Echo from sculpt to textured model next to the reference" loading="lazy"></a>
+        <a href="assets/img/lolitems-rig.webp"><img class="fit" src="assets/thumb/lolitems-rig.webp" alt="Both items on the character rig" loading="lazy"></a>
+      </div>
+      <p class="small">Original Isaac Kog'Maw mod by <a href="https://divineskins.gg/ShrimpBack/isaac-kogmaw">ShrimpBack</a>.</p>
+    </article>
+
+    <article id="cleanslate">
+      <h3>Cleanslate</h3>
+      <p class="meta">FPS demo, team of 21, 2024, Unreal Engine 5</p>
+      <p>A first-person shooter demo built around slime mechanics, made with concept artists, 3D artists, designers, programmers and an animator. I was the technical artist.</p>
+      <ul>
+        <li>Led discussions on mechanics, prototyping, testing and technical problems</li>
+        <li>Used object pooling to keep the slime effects cheap</li>
+        <li>Helped refine the demo to meet the project goals</li>
+      </ul>
+      <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/WZ8CBVhFZDk" title="Cleanslate video" loading="lazy" allowfullscreen></iframe></div>
+      <div class="gallery">
+        <a href="assets/img/cleanslate-example1.webp"><img src="assets/thumb/cleanslate-example1.webp" alt="Cleanslate screenshot" loading="lazy"></a>
+        <a href="assets/img/cleanslate-example2.webp"><img src="assets/thumb/cleanslate-example2.webp" alt="Cleanslate screenshot" loading="lazy"></a>
+        <a href="assets/img/cleanslate-example3.webp"><img src="assets/thumb/cleanslate-example3.webp" alt="Cleanslate screenshot" loading="lazy"></a>
+      </div>
+    </article>
+
+    <article id="l-system-trees">
+      <h3>L-System Tree Generator</h3>
+      <p class="meta">Procedural tool, Unreal Engine 5, C++ and Blueprint</p>
+      <p>A tree generator that grows branches from L-system rules. I based it on The Algorithmic Beauty of Plants and exposed the inputs so the trees can be changed without touching code. It was made for a module on building tools for artists and designers.</p>
+      <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/BstpagjY4Jw" title="L-System Tree Generator video" loading="lazy" allowfullscreen></iframe></div>
+      <div class="gallery">
+        <a href="assets/img/lsystem-example.webp"><img src="assets/thumb/lsystem-example.webp" alt="Generated tree" loading="lazy"></a>
+        <a href="assets/img/lsystem-example2.webp"><img src="assets/thumb/lsystem-example2.webp" alt="Generated tree" loading="lazy"></a>
+        <a href="assets/img/lsystem-example3.webp"><img src="assets/thumb/lsystem-example3.webp" alt="Generated tree" loading="lazy"></a>
+        <a href="assets/img/lsystem-example4.webp"><img src="assets/thumb/lsystem-example4.webp" alt="Generated tree" loading="lazy"></a>
+        <a href="assets/img/lsystem-example6.webp"><img src="assets/thumb/lsystem-example6.webp" alt="Generated tree" loading="lazy"></a>
+        <a href="assets/img/lsystem-example7.webp"><img src="assets/thumb/lsystem-example7.webp" alt="Generated tree" loading="lazy"></a>
+        <a href="assets/img/lsystem-example8.webp"><img src="assets/thumb/lsystem-example8.webp" alt="Generated tree" loading="lazy"></a>
+      </div>
+    </article>
+
+    <article id="battleforge-modding">
+      <h3>BattleForge Modding</h3>
+      <p class="meta">Modding, 2020, BFModelViewer</p>
+      <p>Before uni I got into modding BattleForge through the Skylords Reborn community, the fan project that brought the game back online. I got the creature models working outside the game, then re-rigged them and redid the weight painting so they could be posed and animated again.</p>
+      <ul>
+        <li>Extracted creature models from the game files</li>
+        <li>Re-rigged and re-weighted them, tested with a punch animation</li>
+        <li>Worked through tool problems with other modders on the <a href="https://forum.skylords.eu/index.php?/topic/6846-problems-with-bfmodelviewer/">Skylords Reborn forum</a></li>
+      </ul>
+      <div class="gallery">
+        <a href="assets/img/battleforge-1.webp"><img src="assets/thumb/battleforge-1.webp" alt="BattleForge creature" loading="lazy"></a>
+        <a href="assets/img/battleforge-2.webp"><img src="assets/thumb/battleforge-2.webp" alt="BattleForge creature" loading="lazy"></a>
+        <video src="assets/img/battleforge-punch.mp4" controls muted playsinline preload="metadata"></video>
+      </div>
+    </article>
+
+    <article id="3d-scanning">
+      <h3>3D Scanning and Photogrammetry</h3>
+      <p class="meta">2018 and 2023, KScan3D, Creaform VXelements</p>
+      <p>In 2018 I scanned a figurine with KScan3D to see how far I could take it, combining several scans and cleaning the mesh from about 213k down to 178k vertices. In 2023 a uni module covered motion tracking and photogrammetry, and I used a Creaform handheld scanner with VXelements to capture a detailed mech model.</p>
+      <div class="gallery">
+        <a href="assets/img/scan-figure.webp"><img src="assets/thumb/scan-figure.webp" alt="Scanned figurine" loading="lazy"></a>
+        <a href="assets/img/scan-1.webp"><img src="assets/thumb/scan-1.webp" alt="Scan" loading="lazy"></a>
+        <a href="assets/img/scan-2.webp"><img src="assets/thumb/scan-2.webp" alt="Scan" loading="lazy"></a>
+        <a href="assets/img/scan-3.webp"><img src="assets/thumb/scan-3.webp" alt="Scan" loading="lazy"></a>
+        <a href="assets/img/scan-4.webp"><img src="assets/thumb/scan-4.webp" alt="Scan" loading="lazy"></a>
+        <a href="assets/img/scan-5.webp"><img src="assets/thumb/scan-5.webp" alt="Scan" loading="lazy"></a>
+      </div>
+    </article>
+
+    <article id="amaurosis">
+      <h3>Amaurosis</h3>
+      <p class="meta">Horror game, team project, 2023, Unity and C#</p>
+      <p>You can't see, so you walk and throw objects to make noise and reveal the world, but the monster can hear it too. I was the sound engineer.</p>
+      <ul>
+        <li>Sound effects for the mechanics and enemy AI</li>
+        <li>Sounds played at world positions through an event system</li>
+        <li>Object pooling for audio sources</li>
+      </ul>
+      <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/VYD3AC9eWao" title="Amaurosis video" loading="lazy" allowfullscreen></iframe></div>
+      <div class="gallery">
+        <a href="assets/img/amaurosis-menu.webp"><img src="assets/thumb/amaurosis-menu.webp" alt="Amaurosis menu" loading="lazy"></a>
+        <a href="assets/img/amaurosis-splash.webp"><img src="assets/thumb/amaurosis-splash.webp" alt="Amaurosis splash screen" loading="lazy"></a>
+      </div>
+    </article>
+
+    <article id="vr-crane">
+      <h3>VR Sci-Fi Crane</h3>
+      <p class="meta">VR prototype, Unity, C#, OpenXR</p>
+      <p>You work border control and use a crane to sort humans, enemies and aliens, without letting any aliens through the human entrance.</p>
+      <ul>
+        <li>Crane controls on the joysticks with select and hold</li>
+        <li>Hand-mounted camera and monitor for spotting aliens</li>
+        <li>Score and penalty system</li>
+      </ul>
+      <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/k7JC5rdAYdc" title="VR Sci-Fi Crane video" loading="lazy" allowfullscreen></iframe></div>
+    </article>
+
+    <article id="vivifica">
+      <h3>Sci-Fi Third Person</h3>
+      <p class="meta">Third-person demo, Unity HDRP, C#</p>
+      <p>A sci-fi combat demo focused on sword fighting and lighting.</p>
+      <ul>
+        <li>Adjusted Mixamo animations for smoother sword combat</li>
+        <li>NavMesh enemies that react to distance and hits</li>
+        <li>HDRP sky, fog volumes and HDRI lighting</li>
+      </ul>
+      <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/It2Aa4V62eg" title="Sci-Fi Third Person video" loading="lazy" allowfullscreen></iframe></div>
+    </article>
+
+    <article id="scavenger">
+      <h3>Scavenger</h3>
+      <p class="meta">Top-down game, Unity, C#</p>
+      <p>A top-down tank game with AI turrets that track and fire at you when you get in range, a health bar with smoke for damage, and win and lose menus.</p>
+      <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/RqAUuYamIIQ" title="Scavenger video" loading="lazy" allowfullscreen></iframe></div>
+      <div class="gallery">
+        <a href="assets/img/tank-unitytank.webp"><img src="assets/thumb/tank-unitytank.webp" alt="Scavenger in Unity" loading="lazy"></a>
+      </div>
+    </article>
+
+    <article id="cpp-foundations">
+      <h3>C++ Foundations</h3>
+      <p class="meta">First year of uni, C++, SDL2, S2D, OpenGL</p>
+      <p>In my first year I learned C++ by making games without an engine: a Mario-style platformer in SDL2, Pac-Man in S2D and an OpenGL renderer. I wrote the parts an engine normally handles myself: rendering, lighting, materials, text, input, collision, saving high scores and the game loop.</p>
+      <div class="gallery">
+        <video src="assets/img/cpp-mario.mp4" controls muted playsinline preload="metadata"></video>
+        <video src="assets/img/cpp-pacman.mp4" controls muted playsinline preload="metadata"></video>
+        <video src="assets/img/cpp-opengl.mp4" controls muted playsinline preload="metadata"></video>
+      </div>
+    </article>
+  </section>
+
+  <section id="kbm">
+    <h2>KBM Static Skates</h2>
+    <p class="meta">Side project, 2026, Blender and After Effects</p>
+    <p>A small brand I started for mouse skates. I did all the design and 3D work myself. It didn't take off, but I learned a lot from it.</p>
+    <img class="wide" src="assets/img/kbm-cover.webp" alt="KBM Static Skates packaging, skate sheet and mouse on a desk" loading="lazy">
+
+    <h3>What it was</h3>
+    <p>Universal mouse skate dots made from UHMW-PE, 40 to a pack, that you stick on the bottom of a mouse in whatever layout you like.</p>
+
+    <h3>What I made</h3>
+    <ul>
+      <li>The name, logo and packaging design</li>
+      <li>Models of the skate, the packaging and a mouse in Blender, plus all the product renders and clips</li>
+      <li>A cloth simulation for an animated background</li>
+      <li>A logo animation in After Effects</li>
+    </ul>
+    <video class="tall" src="assets/img/kbm-logo-anim.mp4" poster="assets/img/kbm-logo-anim-poster.webp" controls muted loop playsinline preload="metadata"></video>
+    <div class="gallery">
+      <video src="assets/img/kbm-mouse.mp4" controls muted loop playsinline preload="metadata"></video>
+      <video src="assets/img/kbm-cloth.mp4" controls muted loop playsinline preload="metadata"></video>
+      <video src="assets/img/kbm-cloth-bts.mp4" controls muted loop playsinline preload="metadata"></video>
+      <a href="assets/img/kbm-pack-front.webp"><img src="assets/thumb/kbm-pack-front.webp" alt="Pack front" loading="lazy"></a>
+      <a href="assets/img/kbm-pack-back.webp"><img src="assets/thumb/kbm-pack-back.webp" alt="Pack back with specs" loading="lazy"></a>
+      <a href="assets/img/kbm-dot.webp"><img src="assets/thumb/kbm-dot.webp" alt="Single skate render" loading="lazy"></a>
+      <a href="assets/img/kbm-layouts.webp"><img src="assets/thumb/kbm-layouts.webp" alt="4, 10 and 8 dot layouts" loading="lazy"></a>
     </div>
-  </header>
 
-  <main>
-    <h1 class="visually-hidden">Patryk Konefal, Technical Artist: portfolio</h1>
-    <!-- ===== Hero slider ===== -->
-    <section id="home" class="hero" aria-roledescription="carousel" aria-label="Featured games">
-      <div class="hero-slides" id="hero-slides"></div>
-            <div class="hero-ctrl">
-        <div class="hero-tabs" id="hero-tabs" role="group" aria-label="Choose featured game"></div>
-        <div class="hero-arrows">
-          <button type="button" class="ibtn" data-hero="-1" aria-label="Previous featured game">◀</button>
-          <button type="button" class="ibtn" data-hero="1" aria-label="Next featured game">▶</button>
-        </div>
-      </div>
-    </section>
+    <h3>Why it failed</h3>
+    <ul>
+      <li>I opened the store before anyone knew the brand existed. It got no traffic and no sales, and I was paying a monthly fee for it.</li>
+      <li>The product was basically the same as what established brands already sell. Good quality wasn't a reason to pick a brand nobody had heard of.</li>
+      <li>I only had renders, no real photos or reviews, so there wasn't much to make people trust it.</li>
+      <li>I didn't have a plan for getting people to the store at all.</li>
+    </ul>
 
-    <!-- ===== Game select ===== -->
-    <section id="games" class="sec sec-select" aria-labelledby="games-h">
-      <div class="select-bg" id="select-bg" aria-hidden="true"></div>
-      <div class="wrap select-wrap">
-        <div class="sec-title sec-title-dark" data-wm="GAMES">
-          <p class="kicker">Choose your game</p>
-          <h2 id="games-h">Game Select</h2>
-          <span class="orn" aria-hidden="true"></span>
-        </div>
+    <h3>What I'd do differently</h3>
+    <ul>
+      <li>Check people actually want it before ordering stock, by posting about it and sending samples to small creators first.</li>
+      <li>Find something that makes the product different, not just a new logo.</li>
+      <li>Start on a marketplace where buyers already are, and only pay for my own store once it's selling.</li>
+    </ul>
 
-        <div class="stage" id="stage" aria-live="polite">
-          <div class="stage-copy">
-            <p class="stage-num" id="s-num"></p>
-            <p class="stage-genre" id="s-genre"></p>
-            <h3 class="stage-title" id="s-title"></h3>
-            <p class="stage-pitch" id="s-pitch"></p>
-            <ul class="stage-tags" id="s-tags"></ul>
-            <div class="stage-actions">
-              <a class="hexbtn hexbtn-hue" id="s-info" href="#"><span>Game Info</span></a>
-              <button type="button" class="hexbtn hexbtn-line" id="s-trailer"><span>▶ Trailer</span></button>
-            </div>
-          </div>
-          <a class="stage-art" id="s-art" href="#">
-            <img id="s-img" src="" alt="">
-            <span class="stage-lock" id="s-lock" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V8a5 5 0 0110 0v2h1.5v11h-13V10zm2 0h6V8a3 3 0 00-6 0z"/></svg><b id="s-lock-label">Private</b></span>
-            <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-          </a>
-        </div>
+    <h3>Where it is now</h3>
+    <p>The biggest hurdle was building traffic, and I don't have the time, budget or facilities to grow it the way I imagined. I've closed the Shopify store and I'm selling the rest of the stock on eBay.</p>
+  </section>
 
-        <div class="picker" role="group" aria-label="Choose a game" id="picker"></div>
-      </div>
-    </section>
+  <section id="about">
+    <h2>About</h2>
+    <p>I grew up playing MMOs and I've always liked realistic-looking worlds, which is a big part of why I got into making games. I like breaking an idea down into something I can prototype quickly, and I'm still learning about design, UX and how studios work so I can build things with the player in mind.</p>
+    <p>I'm open to on-site, hybrid or remote roles.</p>
 
-    <!-- ===== Videos ===== -->
-    <section id="videos" class="sec sec-dark" aria-labelledby="videos-h">
-      <div class="wrap">
-        <div class="sec-title sec-title-dark" data-wm="VIDEOS">
-          <p class="kicker">Watch</p>
-          <h2 id="videos-h">Video Previews</h2>
-          <span class="orn" aria-hidden="true"></span>
-        </div>
-        <ul class="vids" id="vids"></ul>
-      </div>
-    </section>
+    <h3>Education and experience</h3>
+    <dl class="cv">
+      <dt>2021 to 2024</dt>
+      <dd><strong>BSc (Hons) Computer Games Development, First Class</strong><br>University of Staffordshire. Dissertation on photorealistic environments with procedural content generation. Modules included procedural development and VFX, prototyping for technical designers, mobile games, VR and AR, and game engine creation.</dd>
+      <dt>2017 to 2020</dt>
+      <dd><strong>UAL Level 3 Extended Diploma, Creative Media Production and Technology (Games Design)</strong><br>Northampton College. Unity and C# prototypes for PC, mobile and controller, 3D characters and assets in Maya and Blender, and a group VR health and safety simulation for the college.</dd>
+      <dt>2017 to 2018</dt>
+      <dd><strong>Radio Producer</strong><br>Inspiration 107.8 FM. Produced live and recorded shows, including the morning show, edited in Adobe Audition and handled technical support for the team.</dd>
+    </dl>
 
-    <!-- ===== Profile ===== -->
-    <section id="profile" class="sec sec-profile" aria-labelledby="profile-h">
-      <div class="wrap">
-        <div class="sec-title sec-title-dark" data-wm="PROFILE">
-          <p class="kicker">The dev</p>
-          <h2 id="profile-h">Character Profile</h2>
-          <span class="orn" aria-hidden="true"></span>
-        </div>
-        <div class="profile">
-          <div class="profile-body">
-            <p class="profile-name">Patryk Konefal</p>
-            <dl class="stats">
-              <div><dt>Class</dt><dd>Technical Artist</dd></div>
-              <div><dt>Spec</dt><dd>Idea → Prototype</dd></div>
-              <div><dt>Server &amp; Channel</dt><dd>Northampton, UK</dd></div>
-              <div><dt>Guild</dt><dd>Open to invites ✦</dd><dd class="stat-sub">On-site · Hybrid · Remote</dd></div>
-            </dl>
-            <p>Hey! I'm a technical artist and First Class Computer Games Development graduate. I grew up on MMOs and love photorealistic worlds, which is a big part of why I want to know how games are made.</p>
-            <p>I like breaking ideas down into logic and quick prototypes, and I'm always learning: design, narrative, UX and how professional studios approach things, so I can build mechanics efficiently and with the player in mind.</p>
+    <h3>Skills</h3>
+    <p><strong>Engines and code:</strong> Unreal Engine 5, Unity, C++, C#, Blueprint, PCG Graph, Nanite, OpenGL, SDL2, OpenXR, Android</p>
+    <p><strong>3D:</strong> Blender, Maya, hard surface modelling, texturing, rigging, weight painting, photogrammetry, 3D scanning</p>
+    <p><strong>Other software:</strong> Photoshop, After Effects, DaVinci Resolve, Audition, OBS, Flint, LTK Manager</p>
+    <p><strong>Workflow:</strong> Git, Perforce, Jira, Visual Studio, Rider, Android Studio, Agile</p>
+    <p class="small">Source code for uni projects is private because of plagiarism rules, but I'm happy to share it if you ask.</p>
+  </section>
 
-            <p class="skills-h quest-h">Explored for the love of games</p>
-            <ul class="explored"><li>Mobile</li><li>PC</li><li>Console &amp; controller</li><li>VR</li><li>Game design</li><li>Programming</li><li>Tech art</li><li>Audio</li><li>VFX</li><li>Rigging</li><li>3D capture</li></ul>
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Send me a message here or on <a href="https://www.linkedin.com/in/konefalpatryk/">LinkedIn</a>.</p>
+    <form action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="9a6b570a-3ea3-43b4-afde-e801cd429af3">
+      <input type="hidden" name="subject" value="New message from your portfolio">
+      <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off">
+      <label>Name <input type="text" name="name" autocomplete="name" required></label>
+      <label>Email <input type="email" name="email" autocomplete="email" required></label>
+      <label>Message <textarea name="message" rows="5" required></textarea></label>
+      <button type="submit">Send</button>
+    </form>
+  </section>
 
-            <p class="skills-h quest-h">Quest Log</p>
-            <ol class="quests">
-              <li>
-                <span class="q-when">2021 – 2024</span>
-                <div><p class="q-title">BSc (Hons) Computer Games Development <span class="q-badge">First Class</span></p>
-                <p class="q-where">University of Staffordshire</p>
-                <p class="q-note">Dissertation: <em>Photorealistic Environments with Procedural Content Generation</em>. Modules included Procedural Development &amp; VFX, Prototyping for Technical Designers, Mobile Games Development, Virtual &amp; Augmented Reality and Game Engine Creation.</p></div>
-              </li>
-              <li>
-                <span class="q-when">2017 – 2020</span>
-                <div><p class="q-title">UAL Level 3 Extended Diploma, Creative Media Production &amp; Technology (Games Design)</p>
-                <p class="q-where">Northampton College</p>
-                <p class="q-note">Games-focused media course: prototyped games for PC, mobile and controller in Unity with C#, built 3D characters and assets in Maya and Blender, and covered the 3D pipeline from modelling to texturing, rigging and asset prep. Included a large group VR health &amp; safety simulation for the college, game design research and pitching original game ideas.</p></div>
-              </li>
-              <li>
-                <span class="q-when">2017 – 2018</span>
-                <div><p class="q-title">Radio Producer</p>
-                <p class="q-where">Inspiration 107.8 FM</p>
-                <p class="q-note">Produced live and pre-recorded shows for an estimated 20–30k daily listeners, including leading the morning show. Planned, scripted, recorded and edited segments in Adobe Audition, presented on air and led the team's technical, IT and editing support.</p></div>
-              </li>
-            </ol>
+</main>
 
-            <div class="skillsets">
-              <div><p class="skills-h">Engines &amp; Code</p><ul class="skills"><li>Unreal Engine 5</li><li>Unity</li><li>C++</li><li>C#</li><li>Blueprint</li><li>PCG Graph</li><li>Nanite</li><li>OpenGL</li><li>SDL2</li><li>VR / OpenXR</li><li>Android</li><li>Porting</li></ul></div>
-              <div><p class="skills-h">3D &amp; Tech Art</p><ul class="skills"><li>Hard Surface Modelling</li><li>3D Modelling</li><li>Texturing</li><li>Rigging</li><li>Weight Painting</li><li>Photogrammetry</li><li>3D Scanning</li></ul></div>
-              <div><p class="skills-h">Software</p><ul class="skills"><li>Blender</li><li>Maya</li><li>Photoshop</li><li>After Effects</li><li>HitFilm Express</li><li>DaVinci Resolve</li><li>Audition</li><li>Audacity</li><li>OBS</li><li>HxD</li><li>Flint</li><li>RubyRe</li><li>LTK Manager</li><li>KScan3D</li><li>VXelements / VXscan</li></ul></div>
-              <div><p class="skills-h">Pipeline &amp; Workflow</p><ul class="skills"><li>Git / GitHub</li><li>Perforce</li><li>Jira</li><li>Visual Studio</li><li>Rider</li><li>Android Studio</li><li>Agile / Scrum</li></ul></div>
-              <div><p class="skills-h">Motion, Capture &amp; Broadcast</p><ul class="skills"><li>Motion Tracking</li><li>Kinect v1 &amp; v2</li><li>iPhone Tracking</li><li>AR Face &amp; Location Tracking</li><li>Motion Graphics</li><li>Esports Production</li><li>Audio</li></ul></div>
-            </div>
-            <p class="fine">Uni project source code is private (anti-plagiarism). Ask and I'll share it.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+<footer class="wrap">
+  <p>&copy; 2026 Patryk Konefal</p>
+</footer>
 
-    <!-- ===== Contact ===== -->
-    <section id="contact" class="sec sec-contact">
-      <div class="wrap contact">
-        <div class="contact-copy">
-          <div class="sec-title sec-title-dark sec-title-left" data-wm="HELLO">
-            <p class="kicker">Party up</p>
-            <h2>Contact</h2>
-            <span class="orn" aria-hidden="true"></span>
-          </div>
-          <p class="contact-lead">Got a role, a collab, or an idea you want to see working? Send a message and I'll get back to you.</p>
-          <a class="hexbtn hexbtn-line" href="https://www.linkedin.com/in/konefalpatryk/" target="_blank" rel="noopener"><span>LinkedIn ↗</span></a>
-        </div>
-        <form class="form" action="https://api.web3forms.com/submit" method="POST">
-          <input type="hidden" name="access_key" value="9a6b570a-3ea3-43b4-afde-e801cd429af3">
-          <input type="hidden" name="subject" value="New message from your portfolio">
-          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
-          <label>Name<input type="text" name="name" autocomplete="name" required></label>
-          <label>Email<input type="email" name="email" autocomplete="email" required></label>
-          <label class="full">Message<textarea name="message" rows="4" required></textarea></label>
-          <div class="full form-foot">
-            <button type="submit" class="hexbtn hexbtn-pink"><span>Send Message</span></button>
-            <p class="form-status" role="status" aria-live="polite"></p>
-          </div>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <!-- ===== Footer ===== -->
-  <footer class="footer">
-    <div class="wrap footer-grid">
-      <div class="footer-about">
-        <a class="nav-logo" href="#home" aria-label="Back to top">
-                    <span class="nav-brand"><span class="nav-name">Patryk Konefal</span><span class="nav-sub">Technical Artist</span></span>
-        </a>
-        <p>Technical artist and First Class Computer Games Development graduate in Northampton, UK, turning ideas into working real-time prototypes.</p>
-      </div>
-      <div>
-        <h2 class="footer-h">Games</h2>
-        <ul class="footer-list" id="footer-games"></ul>
-      </div>
-      <div>
-        <h2 class="footer-h">Explore</h2>
-        <ul class="footer-list">
-          <li><a href="#games">Game Select</a></li>
-          <li><a href="#videos">Videos</a></li>
-          <li><a href="#profile">Profile</a></li>
-          <li><button type="button" data-showreel>Showreel</button></li>
-        </ul>
-      </div>
-      <div>
-        <h2 class="footer-h">Contact</h2>
-        <ul class="footer-list">
-          <li><a href="#contact">Send a message</a></li>
-          <li><a href="https://www.linkedin.com/in/konefalpatryk/" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li class="muted">Northampton, UK</li>
-        </ul>
-      </div>
-    </div>
-    <div class="wrap footer-bottom">
-      <p>© <span id="year">2026</span> Patryk Konefal. Some games made with very cool teams.</p>
-      <a href="#home">Back to top ▲</a>
-    </div>
-  </footer>
-
-  <!-- ===== Game info ===== -->
-  <dialog id="game" class="gamepage" aria-labelledby="g-title">
-    <div class="gp-hero" id="g-hero">
-      <div class="gp-bar">
-        <button type="button" class="ibtn" data-step="-1" aria-label="Previous game">◀</button>
-        <button type="button" class="ibtn" data-step="1" aria-label="Next game">▶</button>
-        <button type="button" class="ibtn" data-close aria-label="Close">✕</button>
-      </div>
-      <div class="gp-title">
-        <p class="stage-genre" id="g-genre"></p>
-        <h2 id="g-title"></h2>
-        <p id="g-pitch"></p>
-      </div>
-    </div>
-    <div class="gp-body">
-      <div class="gp-main">
-        <div class="video" id="g-video"></div>
-        <h3>About the project</h3>
-        <p id="g-desc"></p>
-        <h3>What I did</h3>
-        <ul class="feats" id="g-feats"></ul>
-        <h3 id="g-shots-h">Screenshots</h3>
-        <div class="shots" id="g-shots"></div>
-      </div>
-      <aside class="gp-side">
-        <div class="req">
-          <h3>System Requirements</h3>
-          <dl id="g-req"></dl>
-        </div>
-        <ul class="stage-tags" id="g-tags"></ul>
-        <div class="gp-links" id="g-links"></div>
-      </aside>
-    </div>
-  </dialog>
-
-  <dialog id="viewer" class="viewer" aria-label="Media viewer">
-    <button type="button" class="ibtn viewer-x" data-close aria-label="Close">✕</button>
-    <div class="viewer-media" id="viewer-media"></div>
-  </dialog>
-
-  <script src="script.js"></script>
 </body>
 </html>
